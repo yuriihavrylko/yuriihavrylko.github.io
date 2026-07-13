@@ -69,7 +69,7 @@ analytics:
     id: # fill in your Matomo ID
     domain: # fill in your Matomo domain
   cloudflare:
-    id: # fill in your Cloudflare Web Analytics token
+    id: 5133c505ad834c6d949808db51410ccf
   fathom:
     id: # fill in your Fathom Site ID
 
